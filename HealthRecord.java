@@ -15,7 +15,7 @@ public class HealthRecord {
 
     public HealthRecord(int height) {
         this.setHeight(height); // Validate and apply initial height
-        counter++;
+        counter++; // count height
     }
 
     public int getHeight() {
